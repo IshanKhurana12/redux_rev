@@ -1,0 +1,19 @@
+export const data=[
+    {
+        id:1,
+        name:"T-Shirt",
+        price:500,
+        qty:5
+    },
+    {
+        id:2,
+        name:"Jeans",
+        price:1200,
+       qty:10
+    },{
+        id:3,
+        name:"Jacket",
+        price:2500, 
+         qty:8
+    }
+]
